@@ -1,0 +1,225 @@
+/* CMflash distribution: optional driver code omitted. */
+/* Posterior decoding algorithms; generic versions.
+ * 
+ * Contents:
+ *   1. Posterior decoding algorithms.
+ */
+#include <p7_config.h>
+
+#include <math.h>
+#include "easel.h"
+#include "hmmer.h"
+
+/*****************************************************************
+ * 1. Posterior decoding algorithms.
+ *****************************************************************/
+
+/* Function:  p7_GDecoding()
+ * Synopsis:  Posterior decoding of residue assignments.
+ *
+ * Purpose:   Calculates a posterior decoding of the residues in a
+ *            target sequence, given profile <gm> and filled Forward
+ *            and Backward matrices <fwd>, <bck> for the profile
+ *            aligned to that target sequence. The resulting posterior
+ *            decoding is stored in a DP matrix <pp>, provided by the
+ *            caller.
+ *            
+ *            Each residue <i> must have been emitted by match state
+ *            <1..M>, insert state <1..M-1>, or an NN, CC, or JJ loop
+ *            transition.  For <dp = pp->dp>, <xmx = pp->xmx>,
+ *            <MMX(i,k)> is the probability that match <k> emitted
+ *            residue <i>; <IMX(i,k)> is the probability that insert
+ *            <k> emitted residue <i>; <XMX(i,N)>,<XMX(i,C)>,
+ *            <XMX(i,J)> are the probabilities that residue <i> was
+ *            emitted on an NN, CC, or JJ transition. The sum over all
+ *            these possibilities for a given residue <i> is 1.0.
+ *
+ *            Thus the only nonzero entries in a posterior decoding matrix
+ *            <pp> are <M_{1..M}>, <I_{1..M-1}>, <N_{1..L-1}> (residue L
+ *            can't be emitted by N), <C_{2..L}> (residue 1 can't be 
+ *            emitted by C), and <J_{2..L-1}> (residues 1,L can't be
+ *            emitted by J).
+ *            
+ *            In particular, row i=0 is unused (all zeros) in a pp
+ *            matrix; the null2 calculation will take advantage of
+ *            this by using the zero row for workspace.
+ *            
+ *            The caller may pass the Backward matrix <bck> as <pp>,
+ *            in which case <bck> will be overwritten with
+ *            <pp>. However, the caller may \emph{not} overwrite <fwd>
+ *            this way; an <(i-1)> dependency in the calculation of
+ *            NN, CC, JJ transitions prevents this.
+ *
+ * Args:      gm   - profile (must be the same that was used to fill <fwd>, <bck>).
+ *            fwd  - filled Forward matrix 
+ *            bck  - filled Backward matrix
+ *            pp   - RESULT: posterior decoding matrix.
+ *
+ * Returns:   <eslOK> on success.
+ *
+ * Throws:    (no abnormal error conditions)
+ *
+ * Note:      Burns time renormalizing each row. If you don't do this,
+ *            probabilities will have an error of +/- 0.001 or so, creeping
+ *            in from error in FLogsum()'s table approximation and even
+ *            in log() and exp() themselves; including "probabilities"
+ *            up to  ~1.001. Though this isn't going to break anything
+ *            in normal use, it does drive the unit tests wild; the SSE
+ *            implementation is more accurate, and unit tests that try
+ *            to compare SSE and generic results will see differences,
+ *            some sufficient to alter the choice of OA traceback.
+ *    
+ */
+int
+p7_GDecoding(const P7_PROFILE *gm, const P7_GMX *fwd, P7_GMX *bck, P7_GMX *pp)
+{
+  float      **dp   = pp->dp;
+  float       *xmx  = pp->xmx;
+  int          L    = fwd->L;
+  int          M    = gm->M;
+  int          i,k;
+  float        overall_sc = fwd->xmx[p7G_NXCELLS*L + p7G_C] + gm->xsc[p7P_C][p7P_MOVE];
+  float        denom;
+  
+  pp->M = M;
+  pp->L = L;
+
+  XMX(0, p7G_E) = 0.0;
+  XMX(0, p7G_N) = 0.0;		
+  XMX(0, p7G_J) = 0.0;		
+  XMX(0, p7G_B) = 0.0;
+  XMX(0, p7G_C) = 0.0;
+  for (k = 0; k <= M; k++)
+    MMX(0,k) = IMX(0,k) = DMX(0,k) = 0.0;
+  
+  for (i = 1; i <= L; i++)
+    {
+      denom = 0.0;
+      MMX(i,0) = IMX(i,0) = DMX(i,0) = 0.0;
+      for (k = 1; k < M; k++)
+	{
+	  MMX(i,k) = expf(fwd->dp[i][k*p7G_NSCELLS + p7G_M] + bck->dp[i][k*p7G_NSCELLS + p7G_M] - overall_sc); denom += MMX(i,k);
+	  IMX(i,k) = expf(fwd->dp[i][k*p7G_NSCELLS + p7G_I] + bck->dp[i][k*p7G_NSCELLS + p7G_I] - overall_sc); denom += IMX(i,k);
+	  DMX(i,k) = 0.;
+	}
+      MMX(i,M)     = expf(fwd->dp[i][M*p7G_NSCELLS + p7G_M] + bck->dp[i][M*p7G_NSCELLS + p7G_M] - overall_sc); denom += MMX(i,M);
+      IMX(i,M)     = 0.;
+      DMX(i,M)     = 0.;
+      
+      /* order doesn't matter.  note that this whole function is trivially simd parallel */
+      XMX(i,p7G_E) = 0.;
+      XMX(i,p7G_N) = expf(fwd->xmx[p7G_NXCELLS*(i-1) + p7G_N] + bck->xmx[p7G_NXCELLS*i + p7G_N] + gm->xsc[p7P_N][p7P_LOOP] - overall_sc);
+      XMX(i,p7G_J) = expf(fwd->xmx[p7G_NXCELLS*(i-1) + p7G_J] + bck->xmx[p7G_NXCELLS*i + p7G_J] + gm->xsc[p7P_J][p7P_LOOP] - overall_sc);
+      XMX(i,p7G_B) = 0.;
+      XMX(i,p7G_C) = expf(fwd->xmx[p7G_NXCELLS*(i-1) + p7G_C] + bck->xmx[p7G_NXCELLS*i + p7G_C] + gm->xsc[p7P_C][p7P_LOOP] - overall_sc);
+      denom += XMX(i,p7G_N) + XMX(i,p7G_J) + XMX(i,p7G_C);
+      
+      denom = 1.0 / denom;
+      for (k = 1; k < M; k++) {  MMX(i,k) *= denom; IMX(i,k) *= denom; }
+      MMX(i,M)     *= denom;
+      XMX(i,p7G_N) *= denom;
+      XMX(i,p7G_J) *= denom;
+      XMX(i,p7G_C) *= denom;
+    }
+  return eslOK;
+}
+
+/* Function:  p7_GDomainDecoding()
+ * Synopsis:  Posterior decoding of domain location.
+ *
+ * Purpose:   The caller has calculated Forward and Backward matrices
+ *            <fwd> and <bck> for model <gm> aligned to a target
+ *            sequence. (The target sequence doesn't need to be
+ *            provided, because all we need to know is its length
+ *            <L>, and that's available in either of the two DP 
+ *            matrices.)
+ * 
+ *            We use this information to calculate the posterior
+ *            probabilities that we're in a begin state B, end state
+ *            E, or any core model state {M,D,I} at each target
+ *            sequence position <i = 1..L>.
+ * 
+ *            This information is stored in three arrays in
+ *            <ddef>. This routine expects that this storage has
+ *            already been (re)allocated appropriately for a target
+ *            seq of length <L>.
+ * 
+ *            <ddef->btot[i]> stores the cumulative expectation
+ *            $\sum_1^i$ of the number of i's that were emitted (by an
+ *            Mk state) immediately after a B : i.e., the expected
+ *            number of times domains have started at or before
+ *            position i.
+ * 
+ *            <ddef->etot[i]> stores the cumulative expectation
+ *            $\sum_1^i$ of the number of i's that were emitted (by
+ *            an Mk or Dk state) and immediately followed by an end
+ *            transition to E : i.e., the expected number of times
+ *            domains have ended at or before position i.
+ * 
+ *            <ddef->mocc[i]> stores the probability that residue i is
+ *            emitted by the core model, as opposed to the flanking
+ *            N,C,J states : i.e., the probability that i is in a
+ *            domain.
+ * 
+ *            Upon return, each of these arrays has been made, and
+ *            <ddef->L> has * been set.
+ *
+ * Args:      gm   - profile
+ *            fwd  - filled Forward matrix
+ *            bck  - filled Backward matrix
+ *            ddef - container for the results.
+ *
+ * Returns:   <eslOK> on success.
+ *
+ * Throws:    (no abnormal error conditions)
+ * 
+ * Notes:    Ideas for future optimization:
+ * 
+ *           - The calculations only need to access the xmx[CNJBE][i] special
+ *             states in the fwd, bck matrices, so we could use
+ *             streamlined (checkpointed?) matrices that only maintain
+ *             this info over all i. This would be a step in letting
+ *             us do domain parses in linear memory.
+ *   
+ *           - indeed, the <btot>, <etot>, and <mocc> arrays could be made
+ *             sparse; on long target sequences, we expect long
+ *             stretches of negligible posterior probability that
+ *             we're in the model or using a begin or end
+ *             transition.
+ *   
+ *           - indeed indeed, we don't really need to store the <btot>, <etot>,
+ *             and <mocc> arrays at all. We can define regions in a
+ *             single pass in O(1) extra memory, straight from the
+ *             <fwd>, <bck> matrices, if we have to (xref
+ *             J2/101). <p7_domaindef_ByPosteriorHeuristics()> is
+ *             already implemented in a way to make this easy. We're
+ *             not doing that for now, partly for clarity in the code,
+ *             and partly because I think we'll want to output the
+ *             <btot>, <etot>, and <mocc> arrays -- this view of the
+ *             posterior decoding of the domain structure of a target
+ *             sequence will be useful. Also, it's a lot easier to
+ *             implement the <is_multidomain_region()> trigger if
+ *             these arrays are available.  
+ */
+int
+p7_GDomainDecoding(const P7_PROFILE *gm, const P7_GMX *fwd, const P7_GMX *bck, P7_DOMAINDEF *ddef)
+{
+  int   L            = fwd->L;
+  float overall_logp = fwd->xmx[p7G_NXCELLS*L + p7G_C] + gm->xsc[p7P_C][p7P_MOVE];
+  float njcp;
+  int   i;
+
+  for (i = 1; i <= L; i++)
+    {
+      ddef->btot[i] = ddef->btot[i-1] + exp(fwd->xmx[(i-1)*p7G_NXCELLS+p7G_B] + bck->xmx[(i-1)*p7G_NXCELLS+p7G_B] - overall_logp);
+      ddef->etot[i] = ddef->etot[i-1] + exp(fwd->xmx[i    *p7G_NXCELLS+p7G_E] + bck->xmx[i    *p7G_NXCELLS+p7G_E] - overall_logp);
+
+      njcp  = expf(fwd->xmx[p7G_NXCELLS*(i-1) + p7G_N] + bck->xmx[p7G_NXCELLS*i + p7G_N] + gm->xsc[p7P_N][p7P_LOOP] - overall_logp);
+      njcp += expf(fwd->xmx[p7G_NXCELLS*(i-1) + p7G_J] + bck->xmx[p7G_NXCELLS*i + p7G_J] + gm->xsc[p7P_J][p7P_LOOP] - overall_logp);
+      njcp += expf(fwd->xmx[p7G_NXCELLS*(i-1) + p7G_C] + bck->xmx[p7G_NXCELLS*i + p7G_C] + gm->xsc[p7P_C][p7P_LOOP] - overall_logp);
+      ddef->mocc[i] = 1. - njcp;
+    }
+  ddef->L = gm->L;
+  return eslOK;
+}
+/*------------------ end, decoding algorithms -------------------*/

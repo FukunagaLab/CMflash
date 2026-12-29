@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use CMflash in your research, please cite the following manuscript in preparation."
+type: software
+title: "CMflash: a faster reimplementation of CMfinder for RNA structural motif discovery"
+authors:
+  - family-names: "Fukunaga"
+    given-names: "Tsukasa"
+    affiliation: "Keio University"
+version: "1.0"
+date-released: "2026-12-30"
+license: BSD-3-Clause
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Fukunaga"
+      given-names: "Tsukasa"
+      affiliation: "Keio University"
+  title: "CMflash: a faster reimplementation of CMfinder for RNA structural motif discovery"
+  status: in-preparation
+  notes: "Manuscript in preparation."

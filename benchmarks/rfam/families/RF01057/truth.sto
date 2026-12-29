@@ -1,0 +1,109 @@
+# STOCKHOLM 1.0
+#=GF ID SAH
+#=GF AC RF01057
+#=GS s001 DE 75..145
+#=GS s002 DE 145..220
+#=GS s003 DE 190..265
+#=GS s004 DE 168..246
+#=GS s005 DE 105..235
+#=GS s006 DE 200..279
+#=GS s007 DE 140..227
+#=GS s008 DE 16..87
+#=GS s009 DE 92..221
+#=GS s010 DE 181..252
+#=GS s011 DE 125..202
+#=GS s012 DE 18..99
+#=GS s013 DE 171..254
+#=GS s014 DE 199..289
+#=GS s015 DE 155..228
+#=GS s016 DE 64..139
+#=GS s017 DE 185..257
+#=GS s018 DE 60..141
+#=GS s019 DE 42..115
+#=GS s020 DE 67..137
+#=GS s021 DE 114..184
+#=GS s022 DE 153..239
+#=GS s023 DE 133..207
+#=GS s024 DE 182..259
+#=GS s025 DE 45..117
+#=GS s026 DE 197..260
+#=GS s027 DE 55..170
+#=GS s028 DE 184..289
+#=GS s029 DE 49..130
+#=GS s030 DE 72..142
+#=GS s031 DE 28..123
+#=GS s032 DE 40..136
+#=GS s033 DE 194..285
+#=GS s034 DE 172..249
+#=GS s035 DE 160..227
+#=GS s036 DE 55..164
+#=GS s037 DE 200..306
+#=GS s038 DE 5..79
+#=GS s039 DE 143..209
+#=GS s040 DE 164..251
+#=GS s041 DE 180..290
+#=GS s042 DE 50..132
+#=GS s043 DE 122..206
+#=GS s044 DE 124..207
+#=GS s045 DE 49..145
+#=GS s046 DE 32..113
+#=GS s047 DE 26..122
+#=GS s048 DE 89..177
+#=GS s049 DE 154..221
+#=GS s050 DE 166..242
+#=GS s051 DE 175..247
+#=GS s052 DE 51..149
+s001 CA-UUAG-CUGAGGAGCGCUGCAACUCCGG------------------------------------------------UUUACGGAACCAGGCUCAGCAA--------------------------------------------------AUGAAAC-GGCGCUCGUUCCAA
+s002 ----GCU-UCGAGGAGCGCUGCGACUUGCGU----------------------------------------------GGUUUGCAAGCCAGGCUCGGAGCA-U-------------------------------------UCGA------CAGGAAC-GGCGCUCACCCACU
+s003 CCUGUGU-GCGAGGAGCGCUGCGACAG---C----------------------------------------------UUAA---CUGCCAGGCUCGCCCACUG-------------------------------------GAUC-----AAUGCAAC-GGCGCUCGUAAAUA
+s004 C-----A-CCGAGGAGCGUUGCAACGGGAC------------------------------------------------AAGGUCCCGCCAGGCUCGGU--G-AGGG------------------------------CUCCAUAA-----GUUUCAAC-GGCGCUUACUCUGA
+s005 CCUCCCA-CCGAGGAGCGCUGCAACCCCAUUAUUAAAUCGGCACCUGCGGUCGGGUUUCGACCACAGGUGCCGAUUUAGUCGCGGGGCCAGGCUCGGUGAG-G-------------------------------------AGGUAU-CUUCAACGAC-GGCGCUCACUCUGA
+s006 ------A-CUGAGGAGCGUUGCGACAGGUU---------------------------------------------------UUCCUGCCAGGCUCAGU--A-GAUUGA---------------------------AGGACAAUUU---AAAUACAAC-GGCGCUCAGUCAUC
+s007 -----GC-CUGAGGAGCGCUGCAACGGUUAGCAGAU-----------------------------------AUUAACUCGCUAACCGCUAGGCUCAGGC-A-A-------------------------------------UCAUU---UAGAUUAAC-UGCGCUCAUUCAAU
+s008 ----AAU-CCGAGGAGCGCUGCAAGGCUGUC---------------------------------------------GUCCCACAGUUUCAGGCUCGGAUU-------------------------------------------------CAUCAAAC-GGCGCUCAUCCCAC
+s009 C---CCG-CCGAGGGGCGCUGCGACCAUGGACCUGCGGCCCGAGCCGCGAAGCCGCGCACACGUCCGUGCGCGCCUGCGAUCCCUGGCCAGGCUCGGCAGG-GCGU-------------------------------UCCUUCA-----GCGACAAC-GGCGCCCGGACCAA
+s010 ----AAU-CCGAGGGGCGCUGCAGGGCUGUC---------------------------------------------GUUCGACAGUUUCAGGCUCGGAUU-------------------------------------------------UCUCAAAC-GGCGCUCAUCCAAC
+s011 A---CUU-UCGAGGAGCGUUGCAACUCCCG-------------------------------------------------CCCGGGAGCCAGGCUCGAAAGU-C-------------------------------------AUCCC--CCGAUGCAAC-GGCGCUCACCCGCA
+s012 ----GCG-CCGAGGAGCGCUGCGACGGCCCG----------------------------------------------UCGAGGGCCGCCAGGCUCGGCGGG-G-------------------------------------ACAAUCGGUUUUCCAAC-GGCGCUCUGUUUAU
+s013 C---GCC-CCGAGGAGCGCUGCAACAGGGCC----------------------------------------------GCCGGCCCUGCCAGGCUCGGGGAU-GGCG-------------------------------CCCCAUC-----GUUCCAAC-GGCGCUCAGCGAAA
+s014 C---UCG-CCGAGGAGCGCUGCAACAGGACACG-----------------------------------------UCUUGGAUUCCUGCCAGGCUCGGCGAU-UAUCG-----------------------------GGACCUUU-----AAACCAAC-GGCGCUCGGUUCAG
+s015 C---ACU-CCGAGGAGCGUUGCAACGGAUGGC--------------------------------------------CUCGCCUUCCGCCAGGCUCGGAAU-------------------------------------------------GUUUCAAC-GGCGCUCGCAGUUC
+s016 U---CUU-CCGAGGAGCGUUGCAACCGCCACU-------------------------------------------UUAGCUUGGCGGCCAGGCUCGGAACC------------------------------------------------GUGACAAC-GGCGCUCACCCGCA
+s017 C---CUG-CCGAGGAGCGCUGCGACCCGAAA----------------------------------------------UCACGCCGGGCCAGGCUCGGCAAC------------------------------------------------CGAACAAC-GGCGCUCGCAAACC
+s018 C---ACU-CCGAGGAGCGUUGCAACGGAUCGUGGC-------------------------------------GUAACAUGCCCUCCGCCAGGCUCGGACUG------------------------------------------------UCUUCAAC-GGCGCUCGCUGAUC
+s019 G---ACU-UCGAGGAGCGCUGCGAGGCCGG-------------------------------------------------ACCCGGCCCCAGGCUCGAAGCG-G-------------------------------------AAUC------ACCCAAC-GGCGCUCACCUGUA
+s020 U---CUG-CCGAGGAGCGCUGCGACCCUUU-----------------------------------------------AAUUCGGGGGCCAGGCUCGGCAA-------------------------------------------------UGAUCAAC-GGCGCUCGCAAACC
+s021 G---GUU-CCGAGGAGCGCUGCGACGG---U----------------------------------------------UCAC---CCGCCAGGCUCGGGAC--G-------------------------------------CUUC-----CUUUCAAC-GGCGCUCACGUUUU
+s022 C---CAC-CCGAGGGGCGCUGCAGCAGGUU-----------------------------------------------CCAGAACCUGUCAGGCUCGGAUGG-GGCGUU---------------------------UCCUCGAAC-----GCAUCAAC-GGCGCCCAUUCGCA
+s023 A----UU-CCGAGGAGCGUUGCAACGGACCGGC-----------------------------------------AUCCGCCCGGCCGCCAGGCUCGGAA--------------------------------------------------GUUCAAAC-GGCGCUCGCACUAU
+s024 C---AGA-CCGAGGAGCGCUGCAACGGGCA-------------------------------------------------UUGUCCCGCGAGGCUCGGCAAG-G-------------------------------------AAGGA--UCGCUACAAC-GGCGCUCGUUCAUU
+s025 C---UUC-CUGAGGAGCGUUGCAACCCACA------------------------------------------------UCACGUGGACCAGGCUCAGGAC-----------------------------------------UUC-----AUUGCAAC-CACGCUCACCCGCA
+s026 U-----G-CCGAGGAGCGCUGCGAGAC--------------------------------------------------UUCC---GUCCCAGGCUCGGC-------------------------------------------CCU-----UCAAAAAC-UGCGCUCACCUUAA
+s027 C---ACU-CCGAGGAGCGUUGCAACGGAUGGAGGCCUGCGAAGCACAUCGCG---CGGCCGGCGGCACAGCCGCCCCAUGCCAUCCGCCAGGCUCGGACUG------------------------------------------------UCUUCAAC-GGCGCUCGCUGAUC
+s028 C---CGU-UCGAGGGGCGCUGCAGCAGGCC-------------------------------------------------UAGGCCUGUCAGGCUCGAACGG-AGCGCGCUCUCAGGCC------GGCCUCGCCGGUCUGUCAAC-----GCACCAAC-GGCGCCCAUUCGCA
+s029 C---UUU-CCGAGGAGCGUUGCAGCGUCCCCAG------------------------------------------CACGGCGGGGCGCGAGGCUCGGAAGU-C-------------------------------------AUAC-----CCAGCAAC-GACGCUCACCCACG
+s030 U---CUU-CCAAGGAGCGUUGCAGUCGGCC-----------------------------------------------ACAUGGCCGGUCAGGCUUGGAUG-------------------------------------------------ACCCCAAC-GACGCUCACCUGAU
+s031 C---CGG-CCGAGGGGCGCUGCAGCAGGUU--------------------------------------------------CGUCCUGUCAGGCUCGGUCGG-GGCGUUGUCCGC---------------GCAGCGGACGCUCAA-----CGCACAAC-GGCGCCCAUUCGCA
+s032 C---UGU-CCGAGGGGCGCUGCAGCAGGCU--------------------------------------------------AGGCCUGUCAGGCUCGGAUGG-GGCGUUGCUCGC--------------UCCCGCGAGCGCUUAA-----CGCACAAC-GGCGCCCAUUCGCA
+s033 C---CGU-CCGAGGGGCGCUGCAGCAGGUCGGU-----------------------------------------CGACACCGGUUUGUCAGGCUCGGAUGG-GGCGU----------------------------UAACCAUAC-----GCAUCAAC-GGCGCCCAUUCGCA
+s034 U---UGUACCGAGGAGCGCUGCAACGGUCU---------------------------------------------------AUCUCGUGAGGCUCGGACAA-A-------------------------------------UGAACA-ACCCAACAAC-GGCGCUCUUUCACU
+s035 G---UUU-CCGAGGAGCGUUGCGACGGGCC--------------------------------------------------CCGCCCGCCAGGCUCGGAAA-------------------------------------------------UGGUCAAC-CGAGCGGUGUGUCU
+s036 C---UGU-CCGAGGGGCGCUGCAGCAGGUU--------------------------------------------------UACCCUGUCAGGCUCGGAUGG-GGCGUUGUUUGUCAGGUUG-AUCACAGCCGGCAAGCCUUAAA-----CGCACAAC-GGCGCCCAUUCGCA
+s037 C---UGU-CCGAGGGGCGCUGCAGCAGGCA--------------------------------------------------UGACCUGUCAGGCUCGGAUGG-GGCGUUGUUGGUACAGG----GCUCCCUGUAUGGACACUAAA-----CGCACAAC-GGCGCCCAUUCGCA
+s038 U---CUC-CUGAGGAGCGUUGCAACCCACG------------------------------------------------GCAUGUGGUCUAGGCUCAGGAC--U-------------------------------------UCUA-----UUUGCAAC-CACGCUCACCCGCA
+s039 ----UUU-CCGAGGAGCGUUGCGACGGGCA-------------------------------------------------CCGGCCCGCCAGGCUCGGAAA-------------------------------------------------UCUUCACCAGGCGGUGGCCCG--
+s040 C---GCU-CCGAGGAGCGUUGCAGCGCCUCCCACCGG----------------------------------CAGGGCCGGCGGGGCGUGAGGCUCGG-GC--A-------------------------------------UCAU-----CUGGCAAC-GACGCUCAUCCACA
+s041 C---UGU-CCGAGGGGCGCUGCAGCAGGUU--------------------------------------------------UUCCCUGUCAGGCUCGGAUGG-GGCGUUGUUUGCCAGGACGAUCCUCGACCGGCAAACCUUAAA-----CGCACAAC-GGCGCCCAUUCGCA
+s042 C---CGU-UCGAGGAGCGUUGCGACACACCCAUG----------------------------------------CUUUUUUGGGGUGCUAGGCUCGAACAA-G-------------------------------------AAAU------AAACAAC-GGCGCUCACGCUUC
+s043 C---UCU-CCGAGGAGCGUUGCAGCGGCCCCCACA-------------------------------------CAUCAGGCGUGGUCGCGAGGCUCGGAGUC-A-------------------------------------UA-------CCUGCAAC-GACGCUCGCCCACG
+s044 C---AUU-CCGAGGAGCGUUGCAACGACCGGCCCAAG---------------------------------UUCAGACGGGGCGGCCGCCAGGCUCGGAAG--------------------------------------------------UUCAAAC-GGCGCUCGCAGUAU
+s045 C---UGU-CCGAGGGGCGCUGCAGCAGGGU--------------------------------------------------CAUCCUGUCAGGCUCGGAUGG-GGCGUUGUCCGC--------------UCCCGCGGACGCUCAA-----CGCACAAC-GGCGCCCAUUCGCA
+s046 ----CUG-CCGAGGGGCGCUGCGACCGGAUCC--------------------------------------------CUUGAGGCCGGCCAGGCUCGGCCAG-GU----------------------------------GGUACU-----GCAACAAC-GGCGCCCGGCCAGA
+s047 C---CAU-CCGAGGAGCGUUGCAGCGUUCCCCAGCCAGCCA-------------------------UGAGCUGGCCUGCGCGGGGCGUGAGGCUCGGAUUU----------------------------------------CAU-----CCCGCAAC-GACGCUCGCCCACG
+s048 C---CUU-CCGAGGGGCGCUGCAGCAGGCCUG--------------------------------------------CCAACGGCCUGUCAGGCUCGGAAGG-GGCGU----------------------------UUUCCGAAC-----GCAUCAAC-GGCGCCCAUUCGCA
+s049 C---AAC-CUGAGGAGCGCUGCAACGGGGA--------------------------------------------------CUUCCCGCCAGGCUCAGGUU-------------------------------------------------CAUGUAAC-GGCGCUCGCUGACU
+s050 C---AUU-CCGAGGAGCGUUGCAACGGACCGGCA----------------------------------------UGCGCCCGGCCCGCCAGGCUCGGAAG--------------------------------------------------UUCAAAC-GGCGCUCGCACUAU
+s051 C---AAU-CCGAGGAGCGCUGCAGGGCCGUC---------------------------------------------GAUCGACGGUUUCAGGCUCGGAUU-------------------------------------------------CCUUAAAC-GGCGCUCAUCCGAC
+s052 C---UGU-CCGAGGGGCGCUGCAGCAGGUU--------------------------------------------------CAACCUGUCAGGCUCGGAUGG-GGCGUUGACCGGC------------UCAGGCCGGACACUAAA-----CGCACAAC-GGCGCCCAUUCGCA
+#=GC SS_cons :...<<<.<<<<------------<<<<<<_..............................................____>>>>>>------>>>>>>>:.:.....................................::::.....::::::::.::::::::::::::
+//

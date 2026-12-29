@@ -1,0 +1,36 @@
+# Library-only build for the Infernal sources bundled with CMflash.
+srcdir = @srcdir@
+VPATH = $(srcdir)
+CC = @CC@
+AR = @AR@
+CFLAGS = @CFLAGS@
+CPPFLAGS = @CPPFLAGS@
+SIMD_FLAGS = @SSE_CFLAGS@ @NEON_CFLAGS@ @VMX_CFLAGS@
+IMPL = @IMPL_CHOICE@
+INCLUDES = -Isrc -Ihmmer/src -Ieasel -I$(srcdir)/src -I$(srcdir)/hmmer/src -I$(srcdir)/easel
+LIB_CFLAGS = @PTHREAD_CFLAGS@ @PIC_CFLAGS@ $(SIMD_FLAGS) @DEFS@
+
+# Keep the architecture-specific code selected by configure.
+objects = $(patsubst $(srcdir)/%.c,%.o,$(wildcard $(srcdir)/$(1)/*.c))
+CM = $(call objects,src)
+HMM = $(call objects,hmmer/src) $(call objects,hmmer/src/impl_$(IMPL))
+ESL = $(filter-out easel/esl_sse.o easel/esl_neon.o easel/esl_vmx.o,$(call objects,easel)) easel/esl_$(IMPL).o
+
+.DELETE_ON_ERROR:
+.PHONY: all
+all: libinfernal.a libhmmer.a libeasel.a
+
+libinfernal.a: $(CM)
+libhmmer.a: $(HMM)
+libeasel.a: $(ESL)
+
+libinfernal.a libhmmer.a libeasel.a:
+	$(AR) rcs "$@" $^
+
+$(CM) $(HMM) $(ESL): Makefile
+
+%.o: %.c
+	@mkdir -p "$(@D)"
+	$(CC) $(CPPFLAGS) $(CFLAGS) $(LIB_CFLAGS) $(INCLUDES) -MMD -MP -c "$<" -o "$@"
+
+-include $(CM:.o=.d) $(HMM:.o=.d) $(ESL:.o=.d)

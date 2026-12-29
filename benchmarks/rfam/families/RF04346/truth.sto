@@ -1,0 +1,913 @@
+# STOCKHOLM 1.0
+#=GF ID Plastid-ccsA-ndhD-1
+#=GF AC RF04346
+#=GS s001 DE 25..78
+#=GS s002 DE 93..143
+#=GS s003 DE 163..215
+#=GS s004 DE 160..210
+#=GS s005 DE 53..105
+#=GS s006 DE 109..159
+#=GS s007 DE 140..202
+#=GS s008 DE 200..262
+#=GS s009 DE 160..222
+#=GS s010 DE 68..136
+#=GS s011 DE 32..95
+#=GS s012 DE 94..155
+#=GS s013 DE 140..207
+#=GS s014 DE 22..85
+#=GS s015 DE 26..94
+#=GS s016 DE 19..80
+#=GS s017 DE 106..167
+#=GS s018 DE 152..211
+#=GS s019 DE 28..95
+#=GS s020 DE 126..196
+#=GS s021 DE 43..104
+#=GS s022 DE 100..161
+#=GS s023 DE 172..241
+#=GS s024 DE 176..236
+#=GS s025 DE 49..120
+#=GS s026 DE 170..230
+#=GS s027 DE 3..65
+#=GS s028 DE 29..91
+#=GS s029 DE 165..231
+#=GS s030 DE 67..131
+#=GS s031 DE 66..128
+#=GS s032 DE 179..235
+#=GS s033 DE 134..183
+#=GS s034 DE 181..241
+#=GS s035 DE 97..150
+#=GS s036 DE 109..165
+#=GS s037 DE 146..211
+#=GS s038 DE 56..114
+#=GS s039 DE 73..131
+#=GS s040 DE 67..119
+#=GS s041 DE 192..252
+#=GS s042 DE 126..184
+#=GS s043 DE 179..234
+#=GS s044 DE 16..76
+#=GS s045 DE 114..174
+#=GS s046 DE 106..164
+#=GS s047 DE 92..150
+#=GS s048 DE 200..258
+#=GS s049 DE 137..184
+#=GS s050 DE 83..130
+#=GS s051 DE 134..191
+#=GS s052 DE 104..161
+#=GS s053 DE 8..55
+#=GS s054 DE 149..205
+#=GS s055 DE 150..195
+#=GS s056 DE 25..83
+#=GS s057 DE 40..87
+#=GS s058 DE 146..197
+#=GS s059 DE 69..127
+#=GS s060 DE 181..238
+#=GS s061 DE 41..92
+#=GS s062 DE 3..59
+#=GS s063 DE 117..173
+#=GS s064 DE 23..79
+#=GS s065 DE 6..62
+#=GS s066 DE 188..239
+#=GS s067 DE 175..234
+#=GS s068 DE 128..184
+#=GS s069 DE 89..141
+#=GS s070 DE 146..205
+#=GS s071 DE 193..249
+#=GS s072 DE 117..173
+#=GS s073 DE 149..205
+#=GS s074 DE 156..208
+#=GS s075 DE 98..154
+#=GS s076 DE 25..70
+#=GS s077 DE 70..129
+#=GS s078 DE 4..49
+#=GS s079 DE 5..50
+#=GS s080 DE 150..198
+#=GS s081 DE 177..239
+#=GS s082 DE 197..253
+#=GS s083 DE 28..85
+#=GS s084 DE 67..123
+#=GS s085 DE 17..61
+#=GS s086 DE 34..93
+#=GS s087 DE 147..206
+#=GS s088 DE 145..203
+#=GS s089 DE 196..252
+#=GS s090 DE 40..86
+#=GS s091 DE 79..144
+#=GS s092 DE 134..179
+#=GS s093 DE 2..58
+#=GS s094 DE 64..121
+#=GS s095 DE 177..235
+#=GS s096 DE 144..202
+#=GS s097 DE 193..251
+#=GS s098 DE 126..171
+#=GS s099 DE 34..90
+#=GS s100 DE 179..237
+#=GS s101 DE 9..62
+#=GS s102 DE 155..214
+#=GS s103 DE 93..151
+#=GS s104 DE 64..108
+#=GS s105 DE 148..206
+#=GS s106 DE 11..69
+#=GS s107 DE 178..232
+#=GS s108 DE 7..61
+#=GS s109 DE 121..172
+#=GS s110 DE 97..153
+#=GS s111 DE 1..54
+#=GS s112 DE 28..86
+#=GS s113 DE 164..220
+#=GS s114 DE 183..237
+#=GS s115 DE 156..212
+#=GS s116 DE 199..255
+#=GS s117 DE 150..208
+#=GS s118 DE 23..75
+#=GS s119 DE 19..75
+#=GS s120 DE 29..86
+#=GS s121 DE 107..160
+#=GS s122 DE 195..251
+#=GS s123 DE 31..89
+#=GS s124 DE 155..206
+#=GS s125 DE 154..213
+#=GS s126 DE 42..98
+#=GS s127 DE 178..236
+#=GS s128 DE 81..135
+#=GS s129 DE 103..159
+#=GS s130 DE 165..221
+#=GS s131 DE 36..91
+#=GS s132 DE 181..237
+#=GS s133 DE 167..227
+#=GS s134 DE 78..135
+#=GS s135 DE 142..197
+#=GS s136 DE 138..198
+#=GS s137 DE 23..71
+#=GS s138 DE 76..127
+#=GS s139 DE 114..167
+#=GS s140 DE 12..63
+#=GS s141 DE 156..201
+#=GS s142 DE 158..216
+#=GS s143 DE 66..117
+#=GS s144 DE 7..61
+#=GS s145 DE 83..135
+#=GS s146 DE 6..59
+#=GS s147 DE 106..165
+#=GS s148 DE 154..212
+#=GS s149 DE 183..242
+#=GS s150 DE 53..105
+#=GS s151 DE 141..197
+#=GS s152 DE 7..58
+#=GS s153 DE 126..184
+#=GS s154 DE 126..178
+#=GS s155 DE 149..208
+#=GS s156 DE 9..62
+#=GS s157 DE 104..161
+#=GS s158 DE 183..235
+#=GS s159 DE 12..71
+#=GS s160 DE 59..109
+#=GS s161 DE 188..236
+#=GS s162 DE 9..53
+#=GS s163 DE 104..160
+#=GS s164 DE 15..72
+#=GS s165 DE 106..161
+#=GS s166 DE 110..169
+#=GS s167 DE 105..170
+#=GS s168 DE 138..192
+#=GS s169 DE 43..99
+#=GS s170 DE 189..244
+#=GS s171 DE 189..245
+#=GS s172 DE 169..225
+#=GS s173 DE 115..172
+#=GS s174 DE 83..140
+#=GS s175 DE 43..101
+#=GS s176 DE 76..133
+#=GS s177 DE 169..226
+#=GS s178 DE 119..176
+#=GS s179 DE 31..82
+#=GS s180 DE 84..143
+#=GS s181 DE 114..172
+#=GS s182 DE 47..104
+#=GS s183 DE 81..133
+#=GS s184 DE 165..223
+#=GS s185 DE 128..184
+#=GS s186 DE 198..253
+#=GS s187 DE 98..150
+#=GS s188 DE 91..147
+#=GS s189 DE 44..101
+#=GS s190 DE 108..165
+#=GS s191 DE 176..231
+#=GS s192 DE 28..81
+#=GS s193 DE 34..79
+#=GS s194 DE 197..254
+#=GS s195 DE 138..187
+#=GS s196 DE 26..83
+#=GS s197 DE 3..54
+#=GS s198 DE 142..199
+#=GS s199 DE 199..256
+#=GS s200 DE 167..218
+#=GS s201 DE 87..138
+#=GS s202 DE 173..230
+#=GS s203 DE 169..219
+#=GS s204 DE 90..141
+#=GS s205 DE 96..154
+#=GS s206 DE 159..208
+#=GS s207 DE 22..78
+#=GS s208 DE 94..151
+#=GS s209 DE 146..197
+#=GS s210 DE 19..77
+#=GS s211 DE 87..143
+#=GS s212 DE 78..135
+#=GS s213 DE 23..79
+#=GS s214 DE 171..219
+#=GS s215 DE 136..198
+#=GS s216 DE 56..109
+#=GS s217 DE 179..228
+#=GS s218 DE 119..176
+#=GS s219 DE 171..227
+#=GS s220 DE 4..60
+#=GS s221 DE 184..237
+#=GS s222 DE 79..130
+#=GS s223 DE 176..221
+#=GS s224 DE 135..188
+#=GS s225 DE 116..162
+#=GS s226 DE 145..200
+#=GS s227 DE 71..128
+#=GS s228 DE 111..163
+#=GS s229 DE 111..160
+#=GS s230 DE 178..223
+#=GS s231 DE 36..81
+#=GS s232 DE 143..192
+#=GS s233 DE 187..236
+#=GS s234 DE 94..142
+#=GS s235 DE 107..163
+#=GS s236 DE 147..193
+#=GS s237 DE 67..111
+#=GS s238 DE 86..131
+#=GS s239 DE 142..197
+#=GS s240 DE 81..133
+#=GS s241 DE 13..61
+#=GS s242 DE 70..122
+#=GS s243 DE 194..250
+#=GS s244 DE 102..157
+#=GS s245 DE 61..120
+#=GS s246 DE 8..62
+#=GS s247 DE 77..127
+#=GS s248 DE 103..149
+#=GS s249 DE 133..182
+#=GS s250 DE 184..240
+#=GS s251 DE 140..196
+#=GS s252 DE 54..109
+#=GS s253 DE 106..160
+#=GS s254 DE 157..209
+#=GS s255 DE 146..202
+#=GS s256 DE 183..235
+#=GS s257 DE 112..166
+#=GS s258 DE 144..198
+#=GS s259 DE 77..136
+#=GS s260 DE 196..253
+#=GS s261 DE 80..136
+#=GS s262 DE 4..49
+#=GS s263 DE 91..145
+#=GS s264 DE 34..86
+#=GS s265 DE 36..94
+#=GS s266 DE 76..126
+#=GS s267 DE 55..109
+#=GS s268 DE 36..84
+#=GS s269 DE 134..186
+#=GS s270 DE 3..58
+#=GS s271 DE 71..128
+#=GS s272 DE 173..217
+#=GS s273 DE 43..98
+#=GS s274 DE 100..151
+#=GS s275 DE 107..157
+#=GS s276 DE 51..108
+#=GS s277 DE 120..177
+#=GS s278 DE 49..93
+#=GS s279 DE 6..51
+#=GS s280 DE 47..104
+#=GS s281 DE 25..86
+#=GS s282 DE 127..182
+#=GS s283 DE 16..73
+#=GS s284 DE 102..150
+#=GS s285 DE 80..136
+#=GS s286 DE 191..241
+#=GS s287 DE 42..98
+#=GS s288 DE 76..134
+#=GS s289 DE 132..180
+#=GS s290 DE 38..90
+#=GS s291 DE 129..187
+#=GS s292 DE 93..150
+#=GS s293 DE 181..239
+#=GS s294 DE 51..108
+#=GS s295 DE 121..170
+#=GS s296 DE 199..254
+#=GS s297 DE 41..90
+#=GS s298 DE 149..198
+#=GS s299 DE 191..248
+#=GS s300 DE 65..119
+#=GS s301 DE 189..246
+#=GS s302 DE 42..91
+#=GS s303 DE 172..224
+#=GS s304 DE 51..105
+#=GS s305 DE 22..76
+#=GS s306 DE 94..142
+#=GS s307 DE 107..162
+#=GS s308 DE 35..90
+#=GS s309 DE 191..247
+#=GS s310 DE 192..242
+#=GS s311 DE 179..237
+#=GS s312 DE 18..66
+#=GS s313 DE 12..68
+#=GS s314 DE 179..231
+#=GS s315 DE 153..208
+#=GS s316 DE 66..122
+#=GS s317 DE 57..114
+#=GS s318 DE 183..237
+#=GS s319 DE 152..198
+#=GS s320 DE 104..153
+#=GS s321 DE 194..251
+#=GS s322 DE 76..121
+#=GS s323 DE 182..239
+#=GS s324 DE 126..184
+#=GS s325 DE 182..233
+#=GS s326 DE 186..234
+#=GS s327 DE 5..63
+#=GS s328 DE 186..240
+#=GS s329 DE 156..204
+#=GS s330 DE 64..109
+#=GS s331 DE 155..213
+#=GS s332 DE 52..99
+#=GS s333 DE 145..201
+#=GS s334 DE 46..104
+#=GS s335 DE 69..114
+#=GS s336 DE 39..93
+#=GS s337 DE 29..76
+#=GS s338 DE 167..215
+#=GS s339 DE 123..174
+#=GS s340 DE 188..233
+#=GS s341 DE 166..211
+#=GS s342 DE 138..185
+#=GS s343 DE 73..123
+#=GS s344 DE 172..221
+#=GS s345 DE 77..124
+#=GS s346 DE 8..62
+#=GS s347 DE 64..109
+#=GS s348 DE 161..209
+#=GS s349 DE 17..62
+#=GS s350 DE 134..182
+#=GS s351 DE 149..197
+#=GS s352 DE 165..217
+#=GS s353 DE 123..177
+#=GS s354 DE 16..61
+#=GS s355 DE 93..140
+#=GS s356 DE 134..191
+#=GS s357 DE 51..99
+#=GS s358 DE 134..179
+#=GS s359 DE 113..170
+#=GS s360 DE 187..239
+#=GS s361 DE 71..121
+#=GS s362 DE 97..150
+#=GS s363 DE 62..116
+#=GS s364 DE 181..228
+#=GS s365 DE 19..72
+#=GS s366 DE 53..110
+#=GS s367 DE 132..177
+#=GS s368 DE 23..78
+#=GS s369 DE 134..182
+#=GS s370 DE 55..100
+#=GS s371 DE 91..148
+#=GS s372 DE 86..131
+#=GS s373 DE 39..91
+#=GS s374 DE 109..157
+#=GS s375 DE 85..142
+#=GS s376 DE 193..250
+#=GS s377 DE 59..114
+#=GS s378 DE 200..251
+#=GS s379 DE 154..201
+#=GS s380 DE 37..88
+#=GS s381 DE 41..97
+#=GS s382 DE 130..180
+#=GS s383 DE 168..218
+#=GS s384 DE 13..63
+#=GS s385 DE 44..99
+#=GS s386 DE 76..131
+#=GS s387 DE 171..228
+#=GS s388 DE 103..160
+#=GS s389 DE 31..80
+#=GS s390 DE 103..158
+#=GS s391 DE 193..243
+#=GS s392 DE 18..76
+#=GS s393 DE 28..85
+#=GS s394 DE 137..192
+#=GS s395 DE 79..133
+#=GS s396 DE 137..194
+#=GS s397 DE 27..81
+#=GS s398 DE 14..69
+#=GS s399 DE 154..209
+#=GS s400 DE 104..148
+#=GS s401 DE 113..158
+#=GS s402 DE 68..122
+#=GS s403 DE 45..100
+#=GS s404 DE 196..245
+#=GS s405 DE 32..79
+#=GS s406 DE 3..52
+#=GS s407 DE 182..238
+#=GS s408 DE 157..211
+#=GS s409 DE 84..135
+#=GS s410 DE 51..108
+#=GS s411 DE 128..173
+#=GS s412 DE 85..140
+#=GS s413 DE 36..91
+#=GS s414 DE 11..66
+#=GS s415 DE 154..205
+#=GS s416 DE 26..71
+#=GS s417 DE 75..129
+#=GS s418 DE 13..60
+#=GS s419 DE 77..123
+#=GS s420 DE 100..154
+#=GS s421 DE 186..244
+#=GS s422 DE 65..110
+#=GS s423 DE 22..76
+#=GS s424 DE 199..246
+#=GS s425 DE 48..91
+#=GS s426 DE 155..200
+#=GS s427 DE 116..161
+#=GS s428 DE 67..117
+#=GS s429 DE 175..229
+#=GS s430 DE 97..146
+#=GS s431 DE 37..74
+#=GS s432 DE 39..83
+#=GS s433 DE 133..190
+#=GS s434 DE 106..160
+#=GS s435 DE 93..145
+#=GS s436 DE 114..170
+#=GS s437 DE 118..175
+#=GS s438 DE 156..212
+#=GS s439 DE 73..118
+#=GS s440 DE 10..60
+#=GS s441 DE 88..142
+#=GS s442 DE 71..127
+#=GS s443 DE 29..84
+#=GS s444 DE 180..232
+#=GS s445 DE 152..207
+#=GS s446 DE 31..85
+#=GS s447 DE 119..173
+#=GS s448 DE 197..251
+#=GS s449 DE 28..84
+#=GS s450 DE 104..158
+#=GS s451 DE 82..125
+#=GS s452 DE 104..158
+#=GS s453 DE 189..244
+#=GS s454 DE 49..104
+s001 UAUAAACAAGUGAGAACCAUU-----UAA---------AUC----------A--------------------U----------G----------AUUU------------A-----AAUGGUUCUCACAACCGUC
+s002 -AGAAACAGGUGAGAACCAUU-----UAA---------AUC----------A--------------------U----------G----------AUUU------------A-----AAUGGUUCUCACAAACA--
+s003 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------C--------------------U----------G----------AUUU------------A-----AAUGGUUCUCACAAACGU-
+s004 -AGAAAUAGGUGAGAACCAUU-----UAA---------AUC----------A--------------------U----------G----------AUUU------------A-----AAUGGUUCUCACAAACA--
+s005 UAUAAGCAGGUGAGAACCGUU-----UAA---------AUC----------A--------------------U----------G----------AUUU------------A-----AACGGUUCUCACAAACGU-
+s006 --UAAACCGGCGAGAACCAUU-----UAA---------AUC----------A--------------------G----------G----------AUUU------------A-----AAUGGUUCUCACAAACGU-
+s007 UAUAAACAGGUGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAACGU-
+s008 UAUAAACAGGUGAGAACCAUU-----UAA---------AUC----------ACUACA----------CUACUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACGU-
+s009 UAUAAACAGGUGAGAACCAUU-----UAA---------AUC----------ACUACA----------UUACUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACGU-
+s010 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------ACUAUACUA---ACUUAAAUUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s011 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------ACUAUUA--------CUAUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s012 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------ACUAUA----------CUACUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s013 -AGAAACAGGCGAGAACCAUU-----UAA---------AUC----------AAGUAUCAA---AUAGUAUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s014 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------ACUAUUA--------CUAGAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s015 UAUAAAGAGGCGAGAACCAUU-----UAA---------AUC----------ACUAUACUA---UUUGAUACUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s016 UAUAAAUAGGCGAGAACCAUU-----UAA---------AUC----------AUUAUA----------CUACUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s017 -AAAAACAGGUGAGAACCAUUUAAUUUAA---------AUC----------A--------------------U----------G----------AUUU------------AAAUUAAAUGGUUCUCACAAACGU-
+s018 -AGAAACAGGUGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAAU---
+s019 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------ACUAUACUA----CUUGCAUUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s020 -AUAAACAGGCGAGAACCAUU-----UAA---------AUU----------AAUUUAAAUCAAGUAGUAUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s021 UAUAAACAGGCAAGAACCAUU-----UAA---------AUC----------ACUAUA----------CUACUU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s022 UAUAAACAGGCAAGAACCAUU-----UAA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAACG--
+s023 UAUAAACAGGCGAGAACCAUU-----UAA---------AUC----------ACUCUACUAC-UUGAUUUAAUU----------G----------AUUU------------A-----AAUGGUUCUCACAAAU---
+s024 UAUAAACAGGUGAGAACCAUU-----UAA---------AUC----------AAGUACUA------UAGUACUU----------G----------AUUU------------A-----AAUGGUUCUCAC-------
+s025 -AAAAACAGGGGAGAACCAUU-----UAA---------AUC----------AAUAAAAAUCAAGUAGUAUAGU----------G----------AUUU------------A-----AAUGGUUCUCACAAAUGU-
+s026 --UAAACAGGUGAGAACCAUU-----UCA---------AUC----------AAGUAG----------UAUUGU----------G----------AUUC------------A-----AAUGGUUCUCACAAUGGU-
+s027 UAUAAACAGGUGCGAACCAUU-----UAA---------AUC----------ACUACA----------CUACUU----------C----------AUUU------------A-----AAUGGUUCGCACAAAUGU-
+s028 UAUAAAAAGGCGAGAACCAUU-----UGA---------AUC----------A--------------------CUACACUACUGG----------AUUG------------A-----AAUGGUUCUCACAAACGU-
+s029 --UAAAUAGAUGAGAACCAUU-----UAA---------AUC----------AAGUAGUUA----UAGUAAUUU----------G----------AUUC------------A-----AAUGGUUCUCACAAAGGU-
+s030 --UAAACAGACGAGAACCAUU-----UAA---------AUC----------AAGUAAAA-----UAGUAAUUU----------G----------AUUC------------A-----AAUGGUUCUCACAAAGG--
+s031 ---AAACAGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UAUAAU----------G----------AUUCA---------ACA-----AAUGGUUCUCACAACAGU-
+s032 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s033 --UAAUCCGGCGAGAACCAUU-----UGA---------AUCU--------AG--------------------U----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s034 --UAAGCCAUCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAACGU-
+s035 ---------UUGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAAUGU-
+s036 --UAAGCCAGUGAGAACCAUU-----UGA---------AUC----------AAGUAU----------UUUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s037 --UAAACAGACGAGAACCAUU-----UCA---------AUC----------AAGUAGUA-----UAGUAAUUU----------G----------AUUG------------A-----AAUGGUUCUCACAAAGGU-
+s038 -AUAAACUGUCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAAU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s039 -AUAAACUGUCGAGAACCAUU-----UGA---------AUC----------AUUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s040 ----------UGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAAUGU-
+s041 -AUAAGUCGGCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUGCUU----------G----------AUUC------------A-----AAUGGUUCUCACAAACG--
+s042 ---AAGACAGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGCAAC----------G----------AUUC------------A-----AAUGGUUCUCACAAACA--
+s043 -------CAUCGAGAACCAUU-----UCA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAACGU-
+s044 --UAAGCCGGCGAGAACUAUU-----UGA---------AUC----------AAGUAU----------UGGAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAACGU-
+s045 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAACCAU-
+s046 -AUAAACUGUCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s047 -AUAAACUGUCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s048 -AUAAACUUUCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s049 ---------UUGAGAACCAUU-----UGA---------AUCAA-----GUAA--------------------U----------G----------AUUC------------A-----AAUGGUUCUCAAAAACG--
+s050 ---------GUGAGAACCAUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUU------------A-----AAUGGUUCUCAC-------
+s051 --UAAUCCGGCGAGAACCAUU-----UGA---------AUC----------ACAACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s052 --UAAUCCGGCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s053 ---------UUGAGAACCAUU-----UGA---------AUC----------A--------------------UUA-----CUUG----------AUUC------------A-----AAUGGUUCUCAAAAACG--
+s054 --UAAACCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAAU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s055 ---------GUGAGAACCAUU-----UAA---------AUCAAGUAGUAUAA--------------------U----------G----------AUUU------------A-----AAUGGUUCUC---------
+s056 --UAAACCGUUGAGAACCAUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------UUUC------------A-----AAUGGUUCUCACAAAU---
+s057 ---------GUGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUU------------A-----AAUGGUUCUCAC-------
+s058 -----------GAGAACCAUU-----UAA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAAUGU-
+s059 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s060 --UAAGCCAUCGAGAACCAUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s061 -----------GAGAACCAUU-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAACGU-
+s062 --UAAGCUGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s063 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s064 --UAAACGGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s065 --UAAGCCAGUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCAUAA-----
+s066 -----------GAGAACCAUU-----UCA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAACGU-
+s067 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGCAAU----------G----------AUUC------------A-----CAUGGUUCUCAUAAACA--
+s068 --UAAGCCAGCGAGAACCAUG-----UGA---------AUC----------ACUAAA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s069 --UAAGCCGGCGAGAACCAUU-----UGA---------AUCAAU----GUAA--------------------U----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s070 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AACGGUUCUCACAAACG--
+s071 --UAAGCCAGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACGU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s072 --UAAGCCAGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s073 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UUUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s074 ----------UGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAAUGU-
+s075 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------AAAUAA----------UUUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s076 ---------UUGAGAACCAUU-----UGA---------AUCAA-----GUAA--------------------U----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s077 --UAAGCCGGCGAGAACUAUU-----UGA---------AUC----------AAGUAG----------UGAAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAAUG--
+s078 ---------UUGAGAACCAUU-----UGA---------AUC----------A--------------------UUA-----CUUG----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s079 ---------GUGAGAACCAUU-----UAA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUU------------A-----AAUGGUUCUC---------
+s080 ------UUUUUGAGAACCAUU-----UGA---------AUC----------AAG---------------UGGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s081 --UAAACCAUUAAGAACCAUU-----UGA---------AUC----------AAGUAAUGG----AAAUGGAAU----------G----------AUUC------------A-----AAUGGUUCUCAGAA-----
+s082 --UAAGCCGGCGAGAACCAUU-----UGA---------AUCAAGUAGUAUAA--------------------U----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s083 ---AAGCCGUUGAGAACCAUU-----UGA---------AUC----------ACUACAC--------AGAACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s084 --UAAGCUGUCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s085 ----------UGAGAACCAUU-----UGA---------AUCAA-----GUAA--------------------U----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s086 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGCACU----------G----------AUUC------------A-----CAUGGUUCUCAUAAACA--
+s087 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAACA--
+s088 --UAAGCCAGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCAUAAAC---
+s089 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AGGCAG----------UGUAUC----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s090 --------UUUGAGAACCAUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s091 --UAAACCAGCAAGAACCAUU-----UGA---------AUC----------AUUCCAUUU----CCAUUACUU----------G----------AUUC------------A-----AAUGGUUCUCGAAAAUG--
+s092 ---------UUGAGAACCAUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s093 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAAU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s094 --UAAUCCGGCGAGAACCAUU-----UGA---------AUC----------ACAACA----------CUACUU----------G----------AUUC------------A-----AACGGUUCUCACAAA----
+s095 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAAC---
+s096 -AUAAACUGUCGAGAACCAUU-----UGA---------AUC----------AGUACA----------CUGCUU----------G----------AUUC------------A-----AAUGGUUCUCGCAAA----
+s097 --UAAGCUGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s098 ---------UUGAGAACCAUU-----UGA---------AUC----------ACU---------------ACUU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s099 ---AAGCCGACGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s100 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUCCA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAAC---
+s101 ---------UCGAGAACCAUU-----UCA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUG------------A-----AAUGGUUCUCGCAAACGU-
+s102 -AUAAACUGUUGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s103 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s104 ----------UGAGAACCAUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s105 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGGAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s106 ---AAGCCGUUGAGAACCAUU-----UGA---------AUC----------AAGUUAU--------GUGUAGU----------G----------AUUC------------A-----AAUGGUUUUCACAAG----
+s107 ----AGCCCACGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s108 ----AGCCCACGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s109 --------CACGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s110 --UAAGCCGGCGAGAACCAUU-----UGA---------AUCAAAUAGUGUAA--------------------U----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s111 --------AACCAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGCAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAACG--
+s112 --UAAAUAUUUGAGAACCUUU-----UGA---------AUC----------ACUCUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s113 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCAUAA-----
+s114 ----AGCCCACGAGAACCAUU-----UGA---------AUC----------ACUACG----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s115 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s116 --UAAGCCAGCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCAUAA-----
+s117 ---AAACCAUCGAGAACCUUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAACG--
+s118 ----------UGAGAACCAUU-----UGA---------AUC----------ACUACU---------UUGACUU----------G----------AUUC------------A-----AAUGGUUCUCAAAAACG--
+s119 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s120 -AUGAACCAGUGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUGCGAGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s121 --UAAGCCAGCGAGAACCUUU-----UGA---------AUC----------ACUA--------------GUUU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s122 --UAAGCUGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUAUCU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s123 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGCAAC----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s124 ---------UUGAGAACCAUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------CUUC------------A-----AAUGGUUCUCACAAAU---
+s125 -AUAAAUCAUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s126 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUAUUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s127 UAUAAAUCAGUGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s128 ----AGUCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAAU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s129 --UAAACAGUCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCGCAA-----
+s130 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s131 --UGAACCAGCGAGAACCAUG-----UGA---------AUC----------ACUUA------------UACUU----------G----------AUUC------------A-----CGUGGUUCUCACAAC----
+s132 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUAUCU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s133 -AUAAGACGGCGAGAACCUUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAACG--
+s134 -AUGAACCAGUGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s135 --UAAGCGGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCUCA------
+s136 -AUAAGACGGCGAGAACCUUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAACG--
+s137 ------UUUUUGAGAACCGUU-----UGA---------AUC----------ACU---------------ACGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s138 ---------CUGAGAACCUUU-----UGA---------AUCAAGUAAUAUAA--------------------U----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s139 -----GCUGUUGAGAACCAUU-----UGA---------AUC----------ACUAUA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s140 --------UUUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGAUGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s141 ---------UUGAGAACCAUU-----UGA---------AUCCA-----GUAG--------------------U----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s142 --UAAGCUGGCGAGAAUCAUU-----UGA---------AUC----------AAGCAA----------UGUAGU----------G----------AUUC------------A-----AAUGAUUCUCACAAAU---
+s143 --------UUUGAGAACCAUU-----UGA---------AUC----------ACAUCA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s144 ----AGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s145 --------UGUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s146 ------ACAUCGAGAACCUUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s147 -AUAAAUCGUUGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AAGGGUUCUCACAAAC---
+s148 --UAAAUUGUCGAGAACCCUU-----UAA---------AUCAAGUAAUAUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s149 -AUAAACCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s150 --------UGUGAGAACCUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s151 --UAAAUGAUUGAGAACCAUU-----UGA---------AUC----------A--------------------AGCAACGUAGGG----------UUUC------------A-----AAUGGUUCUCAUCA-----
+s152 ---------GCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAAC---
+s153 --UAAAUCGUCGAGAACCCUU-----UAA---------AUCAAGUAAUAUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s154 -------CAUCGAGAACCCUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s155 -AUAAACUGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s156 ------ACAUCGAGAACCCUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s157 ---AAACAGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s158 -------CAUCGAGAACCCUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s159 -AUAAAUCAUCGAGAACCCCU-----UAA---------AUCAAGUAAUAUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s160 ----------UGAGAACCAUU-----UGA---------AUC----------AAGUCA---------AAGUAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s161 --------GCUGAGAACCUUU-----UGA---------AUC----------ACUA--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s162 ----------UGAGAACCGUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAAA----
+s163 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AGGCAG----------UGUAGC----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s164 -AUGAACCAGUGAGAACCAUG-----UGA---------AUC----------A--------------------A----------GUAGUGCGGGCAUUC------------G-----CAUGGUUCUCACAA-----
+s165 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACA------
+s166 -AUAAACCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s167 --UAAACCAUCAAGAACCAUU-----UGA---------AUC----------AUUCCAUUU----CCAUUACUU----------G----------AUUC------------A-----AAUGGUUCUCGAAAAUG--
+s168 ----AACCGGCGAGAACCAUG-----UUA---------AUU----------AUUACA----------CUACUU----------G----------AUUU------------A-----CAUGGUUCUCACAA-----
+s169 --UAAGUCAGCGAGAACCAUA-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----UAUGGUUCUCACAA-----
+s170 ---AAGCGGACGAGAACCAUU-----UGA---------AUC----------A--------------------UUACACUAGUGG----------AUUC------------A-----AAGGGUUCUCACAA-----
+s171 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCAUAA-----
+s172 --UAAGUCAGCGAGAACCAUA-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----UAUGGUUCUCACAA-----
+s173 -AUAAAUUAUUAAGAACCUUU-----UGA---------AUC----------AAGUAG----------UCCAAU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s174 -AUGAACCAGUGAGAACCAUG-----CGA---------AUCCCCGUACUACU--------------------G----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s175 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s176 --UAAAACAUCGAGAACCCCU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s177 -AUGAACCAGUGAGAACCAUG-----CGA---------AUCCCCGCACUACU--------------------G----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s178 -AUGAACCAGUGAGAACCAUG-----UGA---------AUC----------G--------------------AGUAAUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s179 ---------GCGAGAACCAUU-----UGA---------AUC----------AAAUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s180 -AUAAACCGCCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s181 --UAAAUCGUCGAGAACCCUU-----UGA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AAGGGUUCUCACAAAC---
+s182 -AUGAACCAGUGAGAACCAUG-----CGA---------AUCCCCGCACUACG--------------------G----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s183 ------ACAUCGAGAACCCUU-----UGA---------AUC----------ACUACA----------UUACUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s184 --UAAAUCGUCGAGAACCCUU-----UUA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AAGGGUUCUCACAAAC---
+s185 ----AGCCGAUGAGAACCUUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s186 --UAAACAGUCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCGAA------
+s187 ------UUUGUGAGAACCAUG-----UGA---------AUC----------AAGUAG----------CAUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s188 --UAAGCCGGCGAGAACCAUU-----UGA---------AUC----------AGACAG----------UGUAGC----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s189 -AUGAACCAGUGAGAACCAUG-----CGA---------AUCCCCGCACUACU--------------------G----------G----------AUUA------------A-----CAUGGUUCUCACAA-----
+s190 -AUGAACCAGUGAGAACCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGAG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s191 ---AAGCUGACGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUAUUU----------G----------AUUC------------A-----AAUGGUUCUCACAA-----
+s192 --------GUCGAGAACCUUU-----UGA---------AUCAAGUAAAGUAA--------------------U----------G----------AUUC------------A-----AAAGGUUCUUACAAACG--
+s193 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAAU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s194 -AUGAACCAGUGAGAACCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s195 ---------UCGAGAACCAUU-----UGA---------AUC----------AAGUAU----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCAUAA-----
+s196 --UAAAUCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAA----
+s197 ---------CUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s198 ----AACCGCCGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGGAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAACG--
+s199 ----AACCGCCGAGAACCUUU-----UGA---------AUC----------ACUCCA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAACG--
+s200 ---------CUGAGAACCUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s201 ---------GCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s202 --UAAGACAUCGAGAACCCCU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s203 ---------CUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAA----
+s204 ---------CUGAGAACCCUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s205 --UAAAUCGUCGAGAACCCUU-----UCA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUU------------A-----AGGGGUUCUCACAAAC---
+s206 ----------UGAGAACCAUU-----UGA---------AUC----------A--------------------A----------GUAUUUUAGUCAUUC------------A-----AAUGGUUCUCAAAAA----
+s207 --UAAAUCAUUAAGAACCUUU-----UGA---------AUC----------AAGUAG----------UACAAU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s208 -AUGAACCAGUGAGAACCAUG-----CGA---------AUC----------A--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s209 ---------CUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UUUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s210 --UAAAUCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s211 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s212 -AUGAACCAAUGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUGCGAGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s213 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s214 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACA----------AUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s215 --UAAACCAUCAAGAACCAUU-----UGA---------AUC----------AUUCCAUUU----CCAUUACUU----------G----------AUUC------------A-----AAUGGUUCUCGAAA-----
+s216 --UAAGCCAUCGAGAACCUUU-----UGA---------AUC----------AAAC--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s217 ---------UCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUAAUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s218 -AUGAACCAGUGAGAACCAUG-----CGA---------AUCCCCGCACUACU--------------------U----------G----------AUUC------------G-----CAUGGUUCUCACAA-----
+s219 --UAAAUCAUUAAGAACCUUU-----UGA---------AUC----------AAGUAG----------UCCAAU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s220 --UAAAUCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAAU----------G----------AUUC------------A-----AGGGGUUCUCACAA-----
+s221 -------CGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s222 -------UGUUGAGAACCAUU-----UGA---------AUC----------ACUACA----------AUACUU----------G----------AUUC------------A-----AAAGGUUCUCAUAA-----
+s223 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUUGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s224 --UAAGCCAUGGAGAACCUUU-----UGA---------AUC----------AAAG--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s225 --------UUUGAGAACCAUU-----UGA---------AUC----------AAG---------------UAGU----------G----------UUUC------------A-----AACGGUUCUCAAAAA----
+s226 ---AAGUCGGUGAGAACCAUA-----UGA---------AUC----------ACUACA----------CUACUC----------G----------AUUC------------A-----UAUGGUUCUCACAA-----
+s227 ---AAGUAGCUGAGAACCUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUUACAAAU---
+s228 --------UGUGAGAACCUUU-----UGA---------AUC----------A--------------------A----------GUAAUAUAGUAAUUC------------A-----AAAGGUUCUCACAAAU---
+s229 ---------GUGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----AAUGGUUCUCAACA-----
+s230 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s231 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGCAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s232 ---------CUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s233 ---------GUGAGAACCAUG-----UGA---------AUC----------ACUAUG----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s234 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACA----------UUAAUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s235 ------CCGUUGAGAACCCUU-----UGA---------AUC----------AAGUUGU--------UUGUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAG---
+s236 --------UUUGAGAACCGUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AACGGUUCUCAAAAA----
+s237 ----------UAAGAACCAUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AAUGGUUCUUAAAAA----
+s238 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s239 ----AGUCGGCGAGAACCAUA-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----UAUGGUUCUCACAAA----
+s240 -------CAUCGAGAACCCCU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s241 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUAAUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s242 -------CGUCGAGAACCCUU-----UGA---------AUC----------AAGUAG----------UGUAGC----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s243 --UAAACCAUCAAGAACCUUU-----UGA---------AUC----------AAGUAG----------UAGAAU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s244 ---GAACCGGCGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUAUGGGG----------AUUC------------A-----CAUGGUUCUCACAA-----
+s245 -AUAAAUCGUUGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s246 ------UCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s247 ---------CUGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAA----
+s248 --------UGUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s249 ---------GCGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAC-----
+s250 ----AAUCGUCGAGAACCCGU-----UAA---------AUCAAGUAAUAUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s251 ---AAACCGCUGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----AAAGGCUCUCACAAA----
+s252 ---AAAUAAUAAAGAACCUUU-----UGA---------AUC----------AAGUAG----------UACAAU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s253 ----AGUCGGCGAGAACCAUA-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----UAUGGUUCUCACAA-----
+s254 --------GGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s255 ----AACCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s256 --------GGCGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s257 ----AGUCGGCGAGAACCAUU-----UGA---------AUC----------AAGUAU----------UGGAGU----------G----------AUUC------------A-----CAUGGUUCUCAGAA-----
+s258 ----AGUCGGCGAGAACCAUA-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----UAUGGUUCUCACAA-----
+s259 --UAAGCCAUCGAGAACCUUU-----UGA---------AUC----------AAAAUCA--------AACUAGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s260 -AUGAAUCAGUGAGAACCAUG-----CGA---------AUCCCCGCACUACU--------------------G----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s261 ----AACCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGGAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s262 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------CGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s263 ----AACUGUCGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUAAUU----------G----------AUUC------------A-----AAAGGUUCUCAUAA-----
+s264 --------GUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s265 --UAAGCCGGCGAGAACCAUG-----CGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAAAC---
+s266 ---------UAGAGAACCCCU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCACAAA----
+s267 ----AGCCGACGAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAUGGUUCUCAUAA-----
+s268 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACG----------CUAAUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s269 --------GAGGAGAACCUUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s270 ----AACCGCCGAGAACCUUU-----UGA---------AUC----------ACUCCA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAA----
+s271 -AUGAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUAGUUCUCACAA-----
+s272 ----------UGAGAACCAUG-----UGA---------AUC----------AAA---------------UAGU----------G----------AUUC------------A-----CAUGGUUCUCAAAAA----
+s273 -----AUCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s274 ---------CUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUUACAAAU---
+s275 ----------UGAGAACUUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s276 ----AACCGCCGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------GUUC------------A-----AAAGGUUCUCACAAACG--
+s277 -AUGAACCAGCGAGAACCAUG-----CGA---------AUCCCCGCACUACU--------------------G----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s278 ---------UUGAUAACCAUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AAUGGUUAUCAAAA-----
+s279 ---------UUGAGAACCAUG-----UGA---------AUC----------ACU---------------AUUU----------G----------AUUC------------A-----CAUGGUUCUCAAAAA----
+s280 -AUGAACCAGUGAGAAUCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s281 --AAAGCGGGUGAGAACCCUU-----UGA---------AUC----------A--------------------A----------G----------UAUUGUGGUGAUUCAAA-----AAGGGUUCUCAUAAACG--
+s282 ---AAACAGUCGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCGCAA-----
+s283 -AUGAACCAGUGAGAACCAUG-----CGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s284 ----------UGAGAACCAUU-----UGG---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCAAAA-----
+s285 -----AUCGUCGAGAACCCUU-----UAA---------AUC----------AAGUAA---------UGGUAGU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s286 ----------UAAGAACCUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAAU---
+s287 --UAAGCCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCAUAA-----
+s288 --UAAAUUGUCGAGAACCCUU-----UCA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s289 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACA----------AUACUU----------G----------AUUC------------A-----AAAGGUUCUCAUAA-----
+s290 ---AAGCCUUCGAGAACCUUU-----UGA---------AUC----------AAAG--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s291 --UAAAUCGUGGAGAACCCUU-----UCA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s292 --UAAAUUGUCGAGAACCCUU-----UCA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAA----
+s293 --UAAAUCGUCGAGAACCCUU-----UCA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s294 -AUGAACCAGUGAGAACCAUG-----GGA---------AUCCCCGCAUUACU--------------------C----------G----------AUUC------------C-----CAUGGUUCUCACAA-----
+s295 ----------CGAGAACCUUU-----UGA---------AUC----------AAGUAC----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAA----
+s296 ------CCGCCGAGAACCUUU-----UGA---------AUC----------AAGCAG----------UGUGGU----------G----------AUUC------------A-----AAAGGUUCUUACAAACG--
+s297 ----------CGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCACAAA----
+s298 ----------CGAGAACCUUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAAA----
+s299 -AUGAACGAAUGAGAACCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s300 ----AAUCAUAAAGAACCUUU-----UGA---------AUCAAGUAGUACAA--------------------U----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s301 -AUGAACCAGUGAGAACCGUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s302 --------UGUGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCGAC------
+s303 ------UUUGUGAGAACCCUG-----UGA---------AUC----------ACUAUG----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s304 ----AACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAA----------CAUAGU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s305 ----AGUCGGCGAGAACCAUA-----UGA---------AUC----------ACUACA----------CUACUC----------G----------AUUC------------A-----UAUGGUUCUCACAA-----
+s306 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUAAUU----------G----------AUUC------------A-----AAAGGUUCUCAUAA-----
+s307 ---GAACCGGCAAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s308 ---GAACCGGCAAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s309 ----AACCGACGAGAACCUUU-----UGA---------AUC----------AAGCAA----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCAUAAAU---
+s310 --------AUGAAGAACCUUU-----UGA---------AUCAAGUAGUACAA--------------------U----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s311 --UAAAUUGUCGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s312 ---------GUGAGAACCUUU-----UGA---------AUC----------AAUUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCGAC------
+s313 --UAAGCCGGCGAGAACCGUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s314 --UAAGCCAUCGAGAACCUUU-----UGA---------AUC----------AAAG--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUUAGAA-----
+s315 ----AAUCAUCAAGAACCUUU-----UGA---------AUCAAGUAGUACAA--------------------U----------G----------AUUC------------A-----AAAGGUUCUUACAAC----
+s316 ---AAGCCGUCGAGAACCAUU-----UGA---------AUA----------ACUCCA----------CUACUG----------G----------AUUC------------A-----AAGGGUUCUCACAAA----
+s317 -AUGAACCAGUUAGAACCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s318 ----AACCGGCAAGAACCAUG-----UGA---------AUC----------ACUCCA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s319 ---------UCGAGAACCUUU-----UGA---------AUC----------AAAG--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s320 ---------GCGAGAACCCUU-----UGA---------AUC----------ACUACA----------CUAAUU----------G----------AUUC------------A-----AAGGGUUCUCACAA-----
+s321 --UAAAUUGUCGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAA----
+s322 ---------GCGAGAACCAUU-----UGA---------AUC----------AAGCAG----------UGUACU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s323 -AUGAACCAAUGAGAACCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s324 --UAAAUCGUGGAGAACCCUU-----UCA---------AUC----------AAGUAC----------UGUAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s325 ---AAGCCGUCGAGAACCUUU-----UGA---------AUC----------AAAG--------------UAGU----------G----------AUUC------------A-----AAAGGUUCUUACAA-----
+s326 --------UGUGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCGG-------
+s327 --UAAAUCGUCGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s328 ----AACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------UUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s329 ---------GUGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCGAC------
+s330 ---------GUGAGAACCGUU-----UGA---------AUC----------AAGUAG----------UGUUGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s331 --UAAGCCAGCGAGAACCAUA-----UGA---------AUC----------ACUACAC--------UGCUUGU----------G----------AUUC------------A-----UCUGGUUCUCAAAA-----
+s332 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCGC-------
+s333 --UAAGCCGGCGAAAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s334 --UAAAUCGUAGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s335 ---------GUGAGAACCGUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s336 ----AGUCGGCGAGAACCAUA-----UGA---------AUC----------A--------------------A----------GUAGUGUAGUUAUUC------------A-----UAUGGUUCUCACAA-----
+s337 --------UGUGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCG--------
+s338 ----------CGAGAACCUUU-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s339 ----------CGAGAACCUUU-----UGA---------AUC----------AAGCAG----------UGUGGU----------G----------AUUC------------A-----AAAGGUUCUUACAAACG--
+s340 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s341 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UUUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s342 ---------GUGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCGA-------
+s343 ----------CGAGAACCCAU-----UAA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s344 ---------GUGAGAACCAUG-----UGA---------AUC----------AAGUAG----------CAUAGU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s345 ---------GUGAGAACCAUU-----UGA---------AUC----------AGAUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCGC-------
+s346 ----AACCAGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------UUACUU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s347 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUC---------
+s348 ----------CGAGAACCAUU-----UGA---------AUC----------ACUACA----------CUAAUU----------G----------AUUC------------A-----AAAGGUUCUCAAAA-----
+s349 ---------GUGAGAACCAUU-----UGA---------AUC----------ACGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s350 ----------CGAGAACCAUU-----UGA---------AUCGCUACAAUACU--------------------U----------G----------AUUC------------A-----AAAGGUUCUCAUAA-----
+s351 --------UGUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAGAGU----------G----------AUUC------------A-----AAAGGUUCUCAA-------
+s352 --------GUCGAGAACCCUU-----UAA---------AUC----------AAGUAA----------UAUAGU----------G----------ACUC------------A-----AGGGGUUCUCACAAAC---
+s353 ----AACCGGCGAGAACCGCG-----UGA---------AUC----------AUUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCACAA-----
+s354 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s355 ---------GUGAGAACCUUU-----UGA---------AUC----------AAUUAG----------CGUAGU----------G----------AUUC------------A-----AAUGGUUCUCGG-------
+s356 -AUAAAUUGUUGAGAACCCCU-----UCA---------AUC----------AAGUAA----------UCGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAA-----
+s357 ----------UGAAAACCUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s358 ---------GUGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGGAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s359 -AUGAACCGGCGAGGACCAUG-----UGA---------AUC----------AAGUAU----------UGUAGU----------G----------AUUC------------A-----CAUAGUUCUCACAA-----
+s360 ----------CGAGAACCUUU-----UGA---------AUC----------AAGUAG---------UGCGGGU----------G----------AUUC------------A-----AAAGGUUCUUACAAACG--
+s361 ---------CUGAGAACCUUU-----UGA---------AUC----------AAACGG----------UGUGGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s362 -----GCCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUUUCACAA-----
+s363 ----AGUCGGCGAGAACCAUA-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----UAGGGUUCUCACAA-----
+s364 --------UGUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UAUAGU----------G----------AUUC------------A-----AAAGGUUCUCA--------
+s365 -------CGUCGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGGAAU----------G----------AUUC------------A-----AGGGGUUCUCACAAAC---
+s366 --UAAACUA-CAAGAACCUUU-----UGA---------AUC----------AAAUUG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCAUAAAC---
+s367 ---------GUGAGAACCAUU-----UGA---------AUC----------AAAUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s368 ---AAACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------UUACUU----------G----------AUUC------------A-----CACGGUUCUCACAA-----
+s369 ----------UGAAAACCAUU-----UGA---------AUC----------AAGUAG----------UGCAGU----------G----------AUUC------------A-----AAUGGUUUUCAUAA-----
+s370 ---------GUGAGAACCAUU-----UGA---------AUC----------AGAUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s371 ---AAGCUGUUGAGAACUUUU-----UGA---------AUC----------AAGUAG----------UAUGGU----------G----------AUUC------------A-----AAAAGUUCUCACAAAU---
+s372 ---------GUGAGAACCCUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s373 ----------CGAGAACCUUU-----UGA---------AUC----------AAGUAGUG------UAGUGAGU----------G----------AUUC------------A-----AAAGGUUCUCACAA-----
+s374 ----------UGAGAACCGUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AACGGUUCUCAAAA-----
+s375 --UAAGCUGGCAAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGGAGU----------G----------AUUC------------A-----AAAGGUUCUAACAAA----
+s376 --UAAGCUGGCAAGAACCUUU-----UGA---------AUC----------ACUCCA----------CUACUU----------G----------AUUC------------A-----AAAGGUUCUAACAAA----
+s377 ---AACCAGGCGAGAACCGUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CGUGGUUCUCACAA-----
+s378 ---------GUGAGAACCCUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAGGGUUCUCGCCAUC---
+s379 --------UGUGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCA--------
+s380 ----------CGAGAACCUUU-----UGA---------AUC----------AAGCAG----------UGCGGC----------G----------AUUC------------A-----AAAGGUUCUUACAAGCG--
+s381 --UAAUCCGGUGAAAACCAUA-----UGA---------AUCCAGUAGUGUAG--------------------U----------G----------AUUC------------A-----UAUGGUUCUCAAAA-----
+s382 --------GCGGAGAACCUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAGGUUCUCCCAA-----
+s383 ---------CCGAGAACCUUU-----UGA---------AUC----------ACCACA----------CCGUUU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s384 ---------CCGAGAACCUUU-----UGA---------AUC----------AAACGG----------UGUGGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s385 ---CAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----CGUGGUUCUCGCAA-----
+s386 ---CAACCGGCGAGAACCACA-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUCGCAA-----
+s387 ---AAGCUGUUGAGAACUUUU-----UGA---------AUC----------ACCAUA----------CUAGUU----------G----------AUUC------------A-----AAAAGUUCUCACAAAU---
+s388 -AUGAACCAGUGAGAACCGUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCAAAA-----
+s389 ---------UCAAGAACCUUU-----UGA---------AUCAAGUAGUACAA--------------------U----------G----------AUUC------------A-----AAAGGUUCUUACAA-----
+s390 ---GAACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUA----------CUACUU----------G----------AUUC------------A-----CACGGUUCUCACAA-----
+s391 -----------GAGAACCUUU-----UGA---------AUC----------AAGCAG----------UGCGGC----------G----------AUUC------------A-----AAAGGUUCUUACAAACG--
+s392 --UAAAUCGUGGAGAACCCUU-----UCA---------AUC----------AAGUAA----------UGUAAU----------G----------AUUC------------G-----AGGGGUUCUCACAAAC---
+s393 -AUGAACCAGUUAGAACCAUG-----CGA---------AUC----------C--------------------AGUCGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s394 ---CAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CGUGGUUCUCGCAA-----
+s395 ---------UUGAGAACCUUU-----UGA---------AUC----------ACUCAAGU------AAUGGAGU----------G----------AUUC------------A-----AAAGGUUCUCGCAAA----
+s396 -AUGAACCAGUUAGAACCAUG-----CGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s397 --UGAACAGGUGAGAACCCUG-----UGA---------AUUUA-----AUAAUG---------------UAGU----------G----------AUUC------------A-----CAGGGUUCUCAC-------
+s398 ---GAACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------CUACUU----------G----------AUUC------------A-----CACGGUUCUCACAA-----
+s399 ---CAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CGUGGUUCUCUCAA-----
+s400 ----------UGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s401 ---------UUGAGAACCGGU-----UGA---------AUCAA-----GUAA--------------------U----------G----------AUUC------------A-----ACCGGUUCUCAAAAA----
+s402 --UGAACAGGUGAGAACCCUG-----UGA---------AUUUAAUAGUGUAG--------------------U----------G----------AUUC------------A-----CAAGGUUCUCAC-------
+s403 ---GAACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUA----------CUACUU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s404 ----------CGAGAACCUUU-----UGA---------AUC----------AAACGG----------UGUGGU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s405 ---------GUGAGAACCAUA-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----UAUGGUUCUCGC-------
+s406 ----------CGAGAACCUUU-----UGA---------AUC----------ACCACA----------CCGUUU----------G----------AUUC------------A-----AAAGGUUCUUACAAA----
+s407 ----AGUUGUUGAGAACUUUU-----UGA---------AUC----------AGGUAA----------UGUAAG----------G----------AUUC------------A-----AAAAGUUCUCACAAAU---
+s408 ----AACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UAUAAU----------G----------AUUC------------A-----CGCGGUUCUCGCAA-----
+s409 --------GUUGAGAACCCUU-----UGA---------AUU---------CAAUAA-----------UGUAGU----------G----------ACUC------------A-----AAAGGUUCUCACAAA----
+s410 -AUCAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----CGCGGUUCUCGCAA-----
+s411 ----------UGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUCG--------
+s412 ---GAACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------CUACUU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s413 ---GAACCGGCAAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUGACAA-----
+s414 ---GAACCGGCAAGAACCAUG-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----CAUGGUUCUGACAA-----
+s415 ---------UUGAGAACUUUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAAAGUUCUCACAAAU---
+s416 ---------GUGAGAACCUUU-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUC---------
+s417 ----AACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUA----------CUACUU----------G----------AUUC------------A-----CACGGUUCUCACAA-----
+s418 --------UGUGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUCC--------
+s419 ----------UGAGAACCAUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUCGC-------
+s420 ----AGUCGGCGAGAGCCAUA-----UGA---------AUC----------A--------------------A----------GUAGUGUAGUAAUUC------------A-----UAUGGUUCUCACAA-----
+s421 -AUAAACUGUUGAGAACUUUU-----UGA---------AUC----------A--------------------UUAAGAUACUUG----------AUUC-----------AA-----AAAAGUUCUCACAA-----
+s422 ---------GCGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s423 ----AACCGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------UUACUU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s424 ---------GUGAGAACCAUA-----UGA---------AUC----------GAGUAG----------UGUAGU----------G----------AUUC------------A-----UAUGGUUCUCAC-------
+s425 ----------UAAGAACCGUU-----UGA---------AUC----------AAG---------------UAGU----------G----------AUUC------------A-----AACGGUUCUUAAAA-----
+s426 ---------GUGAGAACCAUA-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----UAUGGUUCUC---------
+s427 ---------GUGAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAAGGUUCUC---------
+s428 ----------CGAGAACCUUU-----UGA---------AUC----------AAGCAG----------UGCGGC----------G----------AUUC------------A-----AAAGGUUCUUACAAAU---
+s429 ---GAACCAGCGAGAACCUGU-----GAAUCAAGUAGCAUA----------G--------------------U----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s430 ---------GUGAAAACCAUA-----UGA---------AUC----------ACUACA----------CUACUU----------G----------AUUC------------A-----UAUGGUUCUCAAAA-----
+s431 ------------GAAUCAAGU-----CAA---------GUA----------A--------------------U----------G----------AUUC------------A-----AAUGAUUUUCAAAAA----
+s432 ----------UGAGAACCUUU-----UGA---------AUC----------AAUUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s433 -AUGAACCAAUUAGAACCAUG-----UGA---------AUC----------C--------------------AGUAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s434 ----AACCGACGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUGUGGGG----------AUUC------------A-----CACGGUUCUCACAA-----
+s435 --UAAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----CGCGGUUCUC---------
+s436 ----AGCCGUUGAGAACUUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAAGUUCUUACAAAU---
+s437 -AUGAACCAAUUAGAACCAUG-----UGA---------AUC----------C--------------------AGCAGUGCGGGG----------AUUC------------G-----CAUGGUUCUCACAA-----
+s438 --UAAACCUAUGAGAACUUUU-----UGA---------AUC----------AAAUAA----------UGGAGU----------G----------AUUC------------A-----AAAAGUUCUCAUAA-----
+s439 ---------GUGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CAUGGUUCUC---------
+s440 ---------UUGAGAACCUUU-----UGA---------CUC----------AAGUAA----------UGGAGU----------G----------AGUC------------A-----AAAGGUUCUCACAAA----
+s441 ----AAUUGGCGAGAACCUUG-----UGA---------AUC----------AAGUAG----------CAUAGU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s442 ---CAACUGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CGCGGUUCUCGCAAA----
+s443 -----GCCGCUGAGAACUUUU-----UGA---------AUC----------ACUAUA----------UUACUU----------G----------AUUC------------A-----AAAAGUUCUUACAAAU---
+s444 ------CGGGCGAGAACCGUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CGUGGUUCUCACAA-----
+s445 ---UAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----CGCGGUUCUCGCAA-----
+s446 ----AACCGCCGAGAACCAUG-----UGA---------AUC----------A--------------------AGUAGUGUGGGG----------AUUC------------A-----CACGGUUCUCACAA-----
+s447 ----AAUUGGCGAGAACCCUG-----UGA---------AUC----------AAGUAG----------CAUAGU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s448 ----AAUUGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------CUACUU----------G----------AUUC------------A-----CAGGGUUCUCACAA-----
+s449 --UAAAUCGUGGAGAACCCUU-----UCA---------AUCAAGUAAUGUAA--------------------U----------G----------AUUC------------A-----AGGGGUUCUCGUAA-----
+s450 ----AACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UAUAGU----------G----------AUUC------------A-----CGCGGUUCUCGCAA-----
+s451 -----------GAGAACCUUU-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----AAUGGUUCUC---------
+s452 ----AAUUGGCGAGAACCCUG-----UGA---------AUC----------ACUAUG----------CUACUU----------G----------AUUG------------A-----CAGGGUUCUCACAA-----
+s453 ---CAACCGGCGAGAACCACG-----UGA---------AUC----------AAGUAA----------UGUAGU----------G----------AUUC------------A-----CGUGGUUCUCGCAA-----
+s454 ---CAACCGGCGAGAACCAUG-----UGA---------AUC----------AAGUAG----------UGUAGU----------G----------AUUC------------A-----CGCGGUUCUCGCAA-----
+#=GC SS_cons ...::::::<<<<<<<<<<<<.....<<<.........<<<..........<_____.........._____>..........>..........>>>>............>.....>>>>>>>>>>>>:::....
+//

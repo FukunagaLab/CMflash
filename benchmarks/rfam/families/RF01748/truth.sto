@@ -1,0 +1,45 @@
+# STOCKHOLM 1.0
+#=GF ID nuoG
+#=GF AC RF01748
+#=GS s001 DE 130..173
+#=GS s002 DE 8..50
+#=GS s003 DE 107..149
+#=GS s004 DE 197..239
+#=GS s005 DE 39..81
+#=GS s006 DE 109..150
+#=GS s007 DE 140..180
+#=GS s008 DE 151..193
+#=GS s009 DE 104..146
+#=GS s010 DE 77..119
+#=GS s011 DE 1..44
+#=GS s012 DE 43..84
+#=GS s013 DE 134..176
+#=GS s014 DE 70..111
+#=GS s015 DE 182..224
+#=GS s016 DE 182..222
+#=GS s017 DE 59..100
+#=GS s018 DE 118..203
+#=GS s019 DE 200..286
+#=GS s020 DE 23..107
+s001 GAAUUUUUGAUUAGC-GCCUGUG-------------------GUAA-------------------------------------CACGGGCCAUUAUGGAAG
+s002 GAAUU-UCGAUUAAC-GCUCGGU-------------------CCCUG------------------------------------ACCGAGAAAA-CUGGAAG
+s003 -GUCAUUCGAUUAAC-GCUUAGU-------------------CCCUG------------------------------------ACUAAGCCAA-CUGGAAG
+s004 GAAUU-UCGAUUAACGCUCAGUC-------------------UCU--------------------------------------GACUGAGAAAACUGGAAG
+s005 GAAUUUUUGAUUAAC-GCCUGCC-------------------GUAA-------------------------------------GGUGGGUCAU-UUGGAAG
+s006 GAAUU-UUGAUUAAC-GCUCGGA-------------------UUUA-------------------------------------UUCGAGCCAA-CUGGAAG
+s007 GUAUUUAUGUUUAAC-GCCUGC--------------------UAAC--------------------------------------GCGGGCCUU-UGGGAAG
+s008 GUAUUUUUGAUUAAC-GCCUGCU-------------------GUUG-------------------------------------AGCGGGCCUU-UGGGAAG
+s009 GAAUU-UCGAUUAAC-UCUCAGU-------------------CUCUG------------------------------------ACUGAGAAAA-CUGGAAG
+s010 GAAUUUUUGAUUAAC-GCUUGCC-------------------UUAU-------------------------------------GGCAAGCCAC-UUGGAAG
+s011 GAAUUUUUGAUUAGC-GCUCGUG-------------------GUAA-------------------------------------CACGGGCCAUUAUGGAAG
+s012 GCAUU-UUGAUUAAC-GCCUGGC-------------------UCGC-------------------------------------GCCAGGCCAA-CUGGAAG
+s013 GAAUUUUUGAUUAAC-GCCUGCC-------------------GCAA-------------------------------------GGCAGGCCAC-UUGGAAG
+s014 GCAUUUUUGAUUAAC-GCCCGCC-------------------GUU--------------------------------------GGCGGGCCUC-ACCUGAG
+s015 GAAUUUUUGAUUAAC-ACUUGCU-------------------GAAA-------------------------------------AGCAGGUCAU-UUGGAAG
+s016 GUAUUUAUGAUUAAC-GCCUGC--------------------UAAC--------------------------------------GCGGGCCUU-UGGGAAG
+s017 GAAUU-UUGAUUAAC-GCUCGAA-------------------GCAA-------------------------------------UUCGAGCCAA-CUGGAAG
+s018 GAUUUUUUGAUUAAC-GCUUGUAAACGAACCGUUUUAAGGUCGUCGUAACA-------------GACAAUAAACGUGUUCAAAUACAAGUCAC-UUGGAAG
+s019 GAAUUUUUGAUUAAC-GCUUGUAAAACGAAC-CGUUU-----CAAGGUCGCCGUAACAGCCAAU-----AAACGUGUUCAA-UUACAAGCCAC-UUGGAAG
+s020 GAAUUUUUGAUUAAC-GCUUGUAAAUGAACCGCCUUAAUGUCGUCGUGCA--------------GACAUUAAAUCGGCUUAUGCACAAGUCAC-UUGGAAG
+#=GC SS_cons :::::::::::::::.<<<<<<<...................____.....................................>>>>>>>:::.:::::::
+//
